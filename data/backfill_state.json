@@ -1,11 +1,11 @@
 {
-  "nextDate": "2026-12-02",
-  "rangeStart": "2026-07-10",
-  "rangeEnd": "2026-12-01",
-  "lastAttempt": "2026-12-02T00:12:02+08:00",
+  "nextDate": "2026-12-03",
+  "rangeStart": "2026-07-11",
+  "rangeEnd": "2026-12-02",
+  "lastAttempt": "2026-12-03T00:25:27+08:00",
   "acceptedThisRun": {
     "上市": 1096,
-    "上櫃": 879
+    "上櫃": 872
   },
   "errors": []
 }
