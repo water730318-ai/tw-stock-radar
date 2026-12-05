@@ -1,11 +1,13 @@
 {
   "nextDate": "2026-12-04",
-  "rangeStart": "2026-07-12",
-  "rangeEnd": "2026-12-03",
-  "lastAttempt": "2026-12-04T00:33:10+08:00",
+  "rangeStart": "2026-07-13",
+  "rangeEnd": "2026-12-04",
+  "lastAttempt": "2026-12-05T11:05:39+08:00",
   "acceptedThisRun": {
-    "上市": 1095,
-    "上櫃": 871
+    "上市": 0,
+    "上櫃": 865
   },
-  "errors": []
+  "errors": [
+    "2026-12-04 上市: HTTP Error 307: Temporary Redirect"
+  ]
 }
